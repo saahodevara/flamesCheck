@@ -61,7 +61,7 @@ export function Flames(){
     }
     
     return <>
-    <h1>FLAMES</h1>
+    <h1>FLAMES CHECKER</h1>
     <div>
         
         <label>Enter your name :</label>
