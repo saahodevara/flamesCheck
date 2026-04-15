@@ -62,6 +62,7 @@ export function Flames(){
     
     return <>
     <h1>FLAMES</h1>
+    <h2>No more manual checking</h2>
     <div>
         
         <label>Enter your name :</label>
